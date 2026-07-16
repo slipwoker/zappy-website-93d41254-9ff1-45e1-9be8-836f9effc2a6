@@ -2,13 +2,13 @@
 
 A men's barbershop business seeking an online presence. The brand centers around grooming and haircut services for men, with a focus on creating a professional and welcoming atmosphere for male clientele.
 
-Source: https://maor-levi-barber-93d41254.zappy5.app
+Source: https://example.com
 
 ---
 
 ## תספורת גברים שתשנה את הלוק — מאור לוי ספר
 
-URL: https://maor-levi-barber-93d41254.zappy5.app
+URL: https://example.com
 Description: מחפש ספר גברים קרוב אליך? מאור לוי ספר מזמין אותך לחוויית תספורת מושלמת באווירה מקצועית וגברית. קבע תור עוד היום וצא מעודכן ומטופח מתמיד.
 
 תספורת גברים שתשנה את הלוק — מאור לוי ספר
@@ -468,7 +468,7 @@ Description: מחפש ספר גברים קרוב אליך? מאור לוי ספ�
 
 ## גלה את השירותים שיהפכו אותך לכוכב — מאור לוי ספר
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/services
+URL: https://example.com/services
 Description: מתספורות קלאסיות ועד עיצוב זקן מדויק, מאור לוי ספר מציע מגוון שירותי גרומינג לגבר המודרני. היכנס לראות מה אנחנו מכינים בשבילך ולהזמין חוויה.
 
 גלה את השירותים שיהפכו אותך לכוכב — מאור לוי ספר
@@ -880,7 +880,7 @@ PROCESS
 
 ## הכירו את הספר שיעשה לכם קסם בראש — מאור לוי ספר
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/about
+URL: https://example.com/about
 Description: מאור לוי ספר הוא הרבה יותר ממספרה — זו פינה של סטייל גברי עם נשמה. קראו על התשוקה, המקצועיות והאווירה שמייחדת את המקום שכולם מדברים עליו.
 
 הכירו את הספר שיעשה לכם קסם בראש — מאור לוי ספר
@@ -1213,7 +1213,7 @@ Description: מאור לוי ספר הוא הרבה יותר ממספרה — ז
 
 ## קבע את התור שיעשה לך את היום — מאור לוי ספר
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצה להרגיש כמו כוכב? צור קשר עם מאור לוי ספר עוד עכשיו. אנחנו כאן כדי לענות, לייעץ ולסגור לך תור למספרה שתעשה הבדל אמיתי בלוק שלך.
 
 קבע את התור שיעשה לך את היום — מאור לוי ספר
@@ -1612,7 +1612,7 @@ Description: רוצה להרגיש כמו כוכב? צור קשר עם מאור 
 
 ## מדיניות פרטיות
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1866,7 +1866,7 @@ Maor Levi Barber ("החברה", "אנו", "שלנו") מחויבת להגן על
 
 ## הצהרת נגישות
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2129,7 +2129,7 @@ Maor Levi Barber מחויבת להנגיש את השירותים לכלל הצי
 
 ## תנאי שימוש
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2411,7 +2411,7 @@ Maor Levi Barber מספקת Barbershop דרך האתר. השירותים כפו�
 
 ## תודה - מאור לוי ברבר
 
-URL: https://maor-levi-barber-93d41254.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Maor Levi Barber - תודה - מאור לוי ברבר
 
 תודה - מאור לוי ברבר

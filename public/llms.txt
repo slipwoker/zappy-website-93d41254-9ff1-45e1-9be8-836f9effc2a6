@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://maor-levi-barber-93d41254.zappy5.app
+https://example.com
 מחפש ספר גברים קרוב אליך? מאור לוי ספר מזמין אותך לחוויית תספורת מושלמת באווירה מקצועית וגברית. קבע תור עוד היום וצא מעודכן ומטופח מתמיד.
 
 ### שירותים
-https://maor-levi-barber-93d41254.zappy5.app/services
+https://example.com/services
 מתספורות קלאסיות ועד עיצוב זקן מדויק, מאור לוי ספר מציע מגוון שירותי גרומינג לגבר המודרני. היכנס לראות מה אנחנו מכינים בשבילך ולהזמין חוויה.
 
 ### אודות
-https://maor-levi-barber-93d41254.zappy5.app/about
+https://example.com/about
 מאור לוי ספר הוא הרבה יותר ממספרה — זו פינה של סטייל גברי עם נשמה. קראו על התשוקה, המקצועיות והאווירה שמייחדת את המקום שכולם מדברים עליו.
 
 ### צור קשר
-https://maor-levi-barber-93d41254.zappy5.app/contact
+https://example.com/contact
 רוצה להרגיש כמו כוכב? צור קשר עם מאור לוי ספר עוד עכשיו. אנחנו כאן כדי לענות, לייעץ ולסגור לך תור למספרה שתעשה הבדל אמיתי בלוק שלך.
 
 ### תודה - מאור לוי ברבר
-https://maor-levi-barber-93d41254.zappy5.app/thank-you
+https://example.com/thank-you
 Maor Levi Barber - תודה - מאור לוי ברבר
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://maor-levi-barber-93d41254.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://maor-levi-barber-93d41254.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://maor-levi-barber-93d41254.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://maor-levi-barber-93d41254.zappy5.app/contact
-- Endpoint: https://maor-levi-barber-93d41254.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -78,6 +78,6 @@ Barbershop
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://maor-levi-barber-93d41254.zappy5.app/sitemap.xml
-- Robots: https://maor-levi-barber-93d41254.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://maor-levi-barber-93d41254.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
