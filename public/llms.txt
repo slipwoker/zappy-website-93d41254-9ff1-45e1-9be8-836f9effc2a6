@@ -1,0 +1,83 @@
+# Maor Levi Barber — Generative Engine Optimization Map
+
+> A men's barbershop business seeking an online presence. The brand centers around grooming and haircut services for men, with a focus on creating a professional and welcoming atmosphere for male clientele.
+
+---
+
+## Pages
+
+### בית
+https://maor-levi-barber-93d41254.zappy5.app
+מחפש ספר גברים קרוב אליך? מאור לוי ספר מזמין אותך לחוויית תספורת מושלמת באווירה מקצועית וגברית. קבע תור עוד היום וצא מעודכן ומטופח מתמיד.
+
+### שירותים
+https://maor-levi-barber-93d41254.zappy5.app/services
+מתספורות קלאסיות ועד עיצוב זקן מדויק, מאור לוי ספר מציע מגוון שירותי גרומינג לגבר המודרני. היכנס לראות מה אנחנו מכינים בשבילך ולהזמין חוויה.
+
+### אודות
+https://maor-levi-barber-93d41254.zappy5.app/about
+מאור לוי ספר הוא הרבה יותר ממספרה — זו פינה של סטייל גברי עם נשמה. קראו על התשוקה, המקצועיות והאווירה שמייחדת את המקום שכולם מדברים עליו.
+
+### צור קשר
+https://maor-levi-barber-93d41254.zappy5.app/contact
+רוצה להרגיש כמו כוכב? צור קשר עם מאור לוי ספר עוד עכשיו. אנחנו כאן כדי לענות, לייעץ ולסגור לך תור למספרה שתעשה הבדל אמיתי בלוק שלך.
+
+### תודה - מאור לוי ברבר
+https://maor-levi-barber-93d41254.zappy5.app/thank-you
+Maor Levi Barber - תודה - מאור לוי ברבר
+
+## Legal & Policy
+
+### Privacy Policy
+https://maor-levi-barber-93d41254.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://maor-levi-barber-93d41254.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://maor-levi-barber-93d41254.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://maor-levi-barber-93d41254.zappy5.app/contact
+- Endpoint: https://maor-levi-barber-93d41254.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Maor Levi Barber
+A men's barbershop business seeking an online presence. The brand centers around grooming and haircut services for men, with a focus on creating a professional and welcoming atmosphere for male clientele.
+
+## Target Audience
+- גברים
+- גברים מקצועיים
+- גברים עירוניים צעירים
+- חתנים בהכנות לחתונה
+
+## Industry
+Barbershop
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://maor-levi-barber-93d41254.zappy5.app/sitemap.xml
+- Robots: https://maor-levi-barber-93d41254.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://maor-levi-barber-93d41254.zappy5.app/llms-full.txt
